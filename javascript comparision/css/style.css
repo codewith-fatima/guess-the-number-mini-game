@@ -1,0 +1,67 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+.game{
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 400px;
+}
+
+h1{
+    color: #333;
+    margin-bottom: 20px;
+}
+
+p{
+    font-size: 20px;
+    color: #555;
+    margin-bottom: 30px;
+
+}
+
+input{
+    padding: 15px;
+    font-size: 24px;
+    width: 100px;
+    text-align: center;
+    border: 3px solid #ddd;
+    border-radius: 8px;
+}
+
+button{
+    margin-top: 30px;
+    padding: 15px 35px;
+    font-size: 20px;
+    background-color: #ff9a9e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#message{
+    margin-top: 30px;
+    font-size: 28px;
+    font-weight: bold;
+    min-height: 60px;
+    line-height: 1.4;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background-color: #ff6f91;
+    transform: scale(1.05);
+}
+
